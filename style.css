@@ -223,8 +223,8 @@ table.tdf { width: 100%; border-collapse: collapse; font-size: 13px; }
 /* ===== Tarjetas de Población, Individuo y Muestra ===== */
 .concepts-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales arriba para Población e Individuo */
+    gap: 28px;                             /* Mayor separación horizontal y vertical entre cuadros */
     margin-top: 20px;
 }
 
