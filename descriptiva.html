@@ -35,7 +35,7 @@
                             <i class="fas fa-globe-americas"></i>
                             <h3>Población</h3>
                         </div>
-                        <p><strong>Textual:</strong> Todas las empresas florícolas ubicadas en el cantón Cayambe.</p>
+                        <p><strong>Textual:</strong> Todas las flores de iris de las especies setosa, versicolor y virginica presentes en el cantón Cayambe, provincia de Pichincha, Ecuador. </p>
                     </div>
                     <div>
                         <span class="symbolic-label">Simbólico:</span>
@@ -52,9 +52,9 @@
                             <i class="fas fa-seedling"></i>
                             <h3>Individuo</h3>
                         </div>
-                        <p><strong>Textual:</strong> Cada una de las empresas florícolas de Cayambe (sus hectáreas suman todas sus fincas).</p>
+                        <p><strong>Textual:</strong> Cada una de las flores de iris del cantón Cayambe.</p>
                     </div>
-                    <div>
+
                         <span class="symbolic-label">Simbólico:</span>
                         <div class="symbolic-box">
                             X<sub>i</sub> ; i = 1, 2, 3, ..., N
@@ -69,13 +69,16 @@
                             <i class="fas fa-vial"></i>
                             <h3>Muestra</h3>
                         </div>
-                        <p>Los datos disponibles provienen de un muestreo no probabilístico por conveniencia de empresas certificadas Florverde (31/03/2025) y Expoflores.</p>
+                        <p><strong>Textual:</strong> Los datos disponibles provienen de una muestra de 150 flores de iris recolectadas en Cayambe, Ecuador, con 50 flores de cada especie. De cada flor se midió la longitud y el ancho del sépalo y del pétalo, en cm.</p>
                     </div>
                     <div>
                         <span class="symbolic-label">Simbólico:</span>
                         <div class="symbolic-box">
-                            M: {x / x ∈ U ∧ Certificación(x) = "Florverde / Expoflores"}<br>
+                            M: {x / x ∈ Flores de Iris ∧ Especie(x) ∈ {setosa, versicolor, virginica} 
+      ∧ Lugar(x) = "Cayambe, Ecuador" ∧ x ∈ Dataset[iris]}
+<br>
                             <strong>n: [150]</strong>
+                            <p>n_setosa = n_versicolor = n_virginica = 50 </p>
                         </div>
                     </div>
                 </div>
