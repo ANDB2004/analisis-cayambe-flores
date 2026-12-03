@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadística Descriptiva - Florícolas de Cayambe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="main-header">
+            <div class="logo"><i class="fa-solid fa-seedling icon-brand"></i> FIGEMPA</div>
+            <nav class="nav-menu">
+                <a href="index.html">Inicio</a>
+                <a href="introduccion.html">Introducción</a>
+                <a href="descriptiva.html" class="active">Estadística Descriptiva</a>
+            </nav>
+        </header>
+
+        <section class="hero-section">
+            <h1 class="flat-title">ESTADÍSTICA DESCRIPTIVA</h1>
+            <p class="subtitle">Superficie cultivada de las empresas florícolas de Cayambe</p>
+        </section>
+
+                <main class="page">
+        <section class="block">
+            <h2>1. Población, muestra y variables</h2>
+            
+            <div class="concepts-grid">
+                <!-- Tarjeta 1: Población -->
+                <div class="concept-card">
+                    <div>
+                        <div class="concept-header">
+                            <i class="fas fa-globe-americas"></i>
+                            <h3>Población</h3>
+                        </div>
+                        <p><strong>Textual:</strong> Todas las empresas florícolas ubicadas en el cantón Cayambe.</p>
+                    </div>
+                    <div>
+                        <span class="symbolic-label">Simbólico:</span>
+                        <div class="symbolic-box">
+                            U: {x / x ∈ Empresas Florícolas ∧ Cantón(x) = "Cayambe"}
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Individuo -->
+                <div class="concept-card">
+                    <div>
+                        <div class="concept-header">
+                            <i class="fas fa-seedling"></i>
+                            <h3>Individuo</h3>
+                        </div>
+                        <p><strong>Textual:</strong> Cada una de las empresas florícolas de Cayambe (sus hectáreas suman todas sus fincas).</p>
+                    </div>
+                    <div>
+                        <span class="symbolic-label">Simbólico:</span>
+                        <div class="symbolic-box">
+                            X<sub>i</sub> ; i = 1, 2, 3, ..., N
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3: Muestra -->
+                <div class="concept-card">
+                    <div>
+                        <div class="concept-header">
+                            <i class="fas fa-vial"></i>
+                            <h3>Muestra</h3>
+                        </div>
+                        <p>Los datos disponibles provienen de un muestreo no probabilístico por conveniencia de empresas certificadas Florverde (31/03/2025) y Expoflores.</p>
+                    </div>
+                    <div>
+                        <span class="symbolic-label">Simbólico:</span>
+                        <div class="symbolic-box">
+                            M: {x / x ∈ U ∧ Certificación(x) = "Florverde / Expoflores"}<br>
+                            <strong>n: [Valor de n]</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                        <div class="variables-section">
+                <h3 class="variables-title" style="font-size: 30px;">TABLA DE VARIABLES</h3>
+
+
+                <div class="table-img-box">
+                    <img src="img/tabla_variables.png" alt="Tabla de variables de las empresas florícolas de Cayambe">
+                </div>
+            </div>
+
+                        <div class="variables-section">
+                <h3 class="variables-title" style="font-size: 30px;">TABLA DE INDICADORES ESTADÍSTICOS
+
+                </h3>
+
+
+                <div class="table-img-box">
+                    <img src="img/tabla_indicadores.png" alt="Tabla de indicadores estadísticos de las empresas florícolas de Cayambe">
+                </div>
+            </div>
+
+
+        </section>
+
+                <!-- Tarjetas Visuales de Variables (Enlazadas a RPubs) -->
+        <section class="vars-showcase">
+            <div class="vars-cards-grid">
+                <!-- 1. Longitud del sépalo -->
+                <a href="https://rpubs.com/Angonzalez/1480390" target="_blank" class="var-visual-card">
+                    <div>
+                        <div class="var-card-media">
+                            <img src="img/img_longitud_sepalo.jpg" alt="Longitud del sépalo">
+                            <span class="var-badge">lg_sep</span>
+                        </div>
+                        <div class="var-card-body">
+                            <h3 class="var-card-title">Longitud del Sépalo</h3>
+                            <div class="var-card-desc">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Regla o calibrador • Ver en RPubs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="var-card-footer">
+                        <div class="var-meta-item">
+                            <i class="fas fa-wave-square"></i>
+                            <span>Continua</span>
+                        </div>
+                        <div class="var-meta-item">
+                            <i class="fas fa-ruler"></i>
+                            <span>Unidad: cm</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 2. Ancho del sépalo -->
+                <a href="https://rpubs.com/Angonzalez/1480391" target="_blank" class="var-visual-card">
+                    <div>
+                        <div class="var-card-media">
+                            <img src="img/img_ancho_sepalo.jpg" alt="Ancho del sépalo">
+                            <span class="var-badge">an_sep</span>
+                        </div>
+                        <div class="var-card-body">
+                            <h3 class="var-card-title">Ancho del Sépalo</h3>
+                            <div class="var-card-desc">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Regla o calibrador • Ver en RPubs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="var-card-footer">
+                        <div class="var-meta-item">
+                            <i class="fas fa-wave-square"></i>
+                            <span>Continua</span>
+                        </div>
+                        <div class="var-meta-item">
+                            <i class="fas fa-ruler"></i>
+                            <span>Unidad: cm</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 3. Longitud del pétalo -->
+                <a href="https://rpubs.com/Angonzalez/1480392" target="_blank" class="var-visual-card">
+                    <div>
+                        <div class="var-card-media">
+                            <img src="img/img_longitud_petalo.jpg" alt="Longitud del pétalo">
+                            <span class="var-badge">lg_pet</span>
+                        </div>
+                        <div class="var-card-body">
+                            <h3 class="var-card-title">Longitud del Pétalo</h3>
+                            <div class="var-card-desc">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Regla o calibrador • Ver en RPubs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="var-card-footer">
+                        <div class="var-meta-item">
+                            <i class="fas fa-wave-square"></i>
+                            <span>Continua</span>
+                        </div>
+                        <div class="var-meta-item">
+                            <i class="fas fa-ruler"></i>
+                            <span>Unidad: cm</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 4. Ancho del pétalo -->
+                <a href="https://rpubs.com/Angonzalez/1480393" target="_blank" class="var-visual-card">
+                    <div>
+                        <div class="var-card-media">
+                            <img src="img/img_ancho_petalo.jpg" alt="Ancho del pétalo">
+                            <span class="var-badge">an_pet</span>
+                        </div>
+                        <div class="var-card-body">
+                            <h3 class="var-card-title">Ancho del Pétalo</h3>
+                            <div class="var-card-desc">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>Regla o calibrador • Ver en RPubs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="var-card-footer">
+                        <div class="var-meta-item">
+                            <i class="fas fa-wave-square"></i>
+                            <span>Continua</span>
+                        </div>
+                        <div class="var-meta-item">
+                            <i class="fas fa-ruler"></i>
+                            <span>Unidad: cm</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- 5. Especie -->
+                <a href="https://rpubs.com/Angonzalez/1480395" target="_blank" class="var-visual-card">
+                    <div>
+                        <div class="var-card-media">
+                            <img src="img/img_especie.jpg" alt="Especie">
+                            <span class="var-badge">esp</span>
+                        </div>
+                        <div class="var-card-body">
+                            <h3 class="var-card-title">Especie</h3>
+                            <div class="var-card-desc">
+                                <i class="fas fa-spa"></i>
+                                <span>Identificación botánica • Ver en RPubs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="var-card-footer">
+                        <div class="var-meta-item">
+                            <i class="fas fa-tags"></i>
+                            <span>Nominal</span>
+                        </div>
+                        <div class="var-meta-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Catálogo: Taxón</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+
+
+        </main>
+    </div>
+    <script src="script.js"></script>
+    <script src="descriptiva.js"></script>
+</body>
+</html>
