@@ -482,3 +482,93 @@ table.tdf { width: 100%; border-collapse: collapse; font-size: 13px; }
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== Adaptación Responsive para Móviles y Tablets ===== */
+@media (max-width: 900px) {
+    .concepts-grid,
+    .vars-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        padding: 20px 14px;
+    }
+
+    /* Menú superior apilado y centrado en móvil */
+    .main-header {
+        flex-direction: column;
+        gap: 14px;
+        padding: 16px;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 16px;
+    }
+
+    .nav-menu a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    /* Títulos principales */
+    .flat-title {
+        font-size: 26px;
+        letter-spacing: 1px;
+    }
+
+    .subtitle {
+        font-size: 14.5px;
+    }
+
+    /* Bloques y tarjetas en 1 sola columna */
+    .block {
+        padding: 18px 16px;
+        margin-bottom: 20px;
+    }
+
+    .concepts-grid,
+    .vars-cards-grid,
+    .grid-2,
+    .grid-3 {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    /* Ajuste de textos dentro de las tarjetas */
+    .concept-header h3 {
+        font-size: 20px;
+    }
+
+    .concept-card p,
+    .symbolic-label,
+    .symbolic-box {
+        font-size: 15px;
+        word-break: break-word; /* Evita que las fórmulas simbólicas se salgan del borde */
+    }
+
+    .variables-title {
+        font-size: 22px;
+    }
+
+    .warning-text {
+        font-size: 14.5px;
+        text-align: left;
+    }
+
+    /* Hexágonos de la página principal */
+    .modules-horizontal-row {
+        gap: 20px;
+    }
+
+    .hexagon-card-link {
+        width: 220px;
+        height: 250px;
+    }
+}
